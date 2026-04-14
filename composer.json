@@ -1,0 +1,40 @@
+{
+    "name": "kalimeraa/grumphp-laravel-translation-checker",
+    "description": "A GrumPHP task that validates Laravel translation files for missing keys, duplicate keys, and synchronization across locales.",
+    "type": "plugin",
+    "keywords": ["grumphp", "laravel", "translation", "i18n", "localization", "language", "quality"],
+    "homepage": "https://github.com/kalimeraa/grumphp-laravel-translation-checker",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Murat Topuz",
+            "email": "hi.mrttpz@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "phpro/grumphp": "^2.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Kalimeraa\\GrumPHPTranslationChecker\\": "src"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Kalimeraa\\GrumPHPTranslationChecker\\Tests\\": "tests"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "phpro/grumphp": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

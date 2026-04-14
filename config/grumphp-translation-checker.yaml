@@ -1,0 +1,8 @@
+services:
+    Kalimeraa\GrumPHPTranslationChecker\Task\TranslationCheckerTask:
+        class: Kalimeraa\GrumPHPTranslationChecker\Task\TranslationCheckerTask
+        arguments:
+          - '@process_builder'
+          - '@formatter.raw_process'
+        tags:
+          - {name: grumphp.task, task: translation_checker}
